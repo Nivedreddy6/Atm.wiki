@@ -1,3 +1,12 @@
+<p align="left">
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/🔙_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to Repository" />
+  </a>
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/▲_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" />
+  </a>
+</p>
+
 # 🚀 Installation & Local Development Setup
 
 This guide provides step-by-step instructions to clone, configure, run, and develop the **Interactive ATM Simulation** locally.

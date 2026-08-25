@@ -1,4 +1,12 @@
-### 🏧 **ATM Simulation Wiki**
+<p align="left">
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/🔙_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to Repository" />
+  </a>
+</p>
+
+---
+
+### 🧭 Navigation
 
 * **[🏠 Home](Home)**
 * **[🏗️ System Architecture](System-Architecture)**
@@ -11,5 +19,7 @@
 * **[🌐 Deployment Guide](Deployment-Guide)**
 
 ---
-**Repository**: [Nivedreddy6/Atm](https://github.com/Nivedreddy6/Atm)  
-**Version**: `v1.0.0`
+
+<p align="center">
+  <sub><strong>ATM Simulation & Banking API</strong><br/>Version 1.0.0</sub>
+</p>

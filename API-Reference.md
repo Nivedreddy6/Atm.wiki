@@ -1,3 +1,12 @@
+<p align="left">
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/🔙_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to Repository" />
+  </a>
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/▲_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" />
+  </a>
+</p>
+
 # 📡 REST API Reference
 
 The ATM API provides endpoints for authentication, transactions, account queries, and administrative controls.

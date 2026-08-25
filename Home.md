@@ -1,6 +1,15 @@
+<p align="left">
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/🔙_BACK_TO-REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white" alt="Back to Repository" />
+  </a>
+  <a href="https://github.com/Nivedreddy6/Atm">
+    <img src="https://img.shields.io/badge/▲_LIVE_APP-VERCEL-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live App" />
+  </a>
+</p>
+
 # 🏧 Welcome to the ATM Simulation & Banking API Wiki
 
-Welcome to the central documentation and engineering knowledge base for the **Python Interactive ATM Simulation & Banking API**. This wiki provides architectural specifications, setup procedures, API references, security protocols, and operational guides for developers, evaluators, and system administrators.
+Welcome to the central documentation and knowledge base for the **Python Interactive ATM Simulation & Banking API**! This wiki provides a comprehensive reference for developers, contributors, and users to understand the architecture, design, security models, and workflows of the application.
 
 ---
 
